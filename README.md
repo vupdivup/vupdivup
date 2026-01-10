@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi there!
 
-<!--
-**vupdivup/vupdivup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![](abra.gif)
 
-Here are some ideas to get you started:
+I'm Matyi, a Budapest-based data engineer and student. Nowadays, I mostly work with dbt, Google Cloud and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a big fan of:
+
+- 🍿 Retro popcorn bags
+- 🎶 Major 6th chords
+- 💻 Modern CRPGs
+
+Stuff I've been looking into:
+
+- 👾 PICO-8
+- 🐹 Golang
+
+Random tools I love:
+
+- 📓 Obsidian
+- 🧰 PowerToys
+- 🌀 Zen Browser
+- 🖌️ Aseprite
+- 🎸 Reaper
+- ✏️ Excalidraw
+
+*Check out my latest project: [typomat](https://github.com/vupdivup/typomat)*
