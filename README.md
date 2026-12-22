@@ -1,27 +1,15 @@
-### Hi there!
+### Hi!
 
 ![](abra.gif)
 
-I'm Matyi, a Budapest-based data engineer and student. Nowadays, I mostly work with dbt, Google Cloud and Python.
+I'm Matyi, a Budapest-based data engineer working mostly with Snowflake. I like to explore design and utility through my projects on this site.
 
-I'm a big fan of:
+Some tools I love:
 
-- 🍿 Retro popcorn bags
-- 🎶 Major 6th chords
-- 💻 Modern CRPGs
-
-Stuff I've been looking into:
-
-- 👾 PICO-8
-- 🐹 Golang
-
-Random tools I love:
-
-- 📓 Obsidian
-- 🧰 PowerToys
-- 🌀 Zen Browser
+- 🌀 Zen
 - 🖌️ Aseprite
-- 🎸 Reaper
-- ✏️ Excalidraw
+- 📝 Zed
+- 🤖 Godot
+- 🎨 Midjourney
 
-*Check out my latest project: [typomat](https://github.com/vupdivup/typomat)*
+*Check out my latest project: [The Square Book](https://vupdivup.github.io/square-book/)*
